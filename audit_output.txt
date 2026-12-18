@@ -1,0 +1,15 @@
+60 direct oriented minors, max absolute discrepancy 9.1503e-82
+cert 1512 80 by 80 samples; min diagonally scaled eigenvalue 0.0027105530741881583
+far 216 80 by 80 samples; min diagonally scaled eigenvalue 0.000523273360984074
+rejected indefinite LinAlgError
+rejected missing lift LinAlgError
+rejected missing deep lift LinAlgError
+rejected asymmetric metric AssertionError
+rejected nonlocal thermal trace AssertionError
+rejected non-clamped correction AssertionError
+rejected tail bound exceeded AssertionError
+verified [25, 29, 0, 6, 15]
+rejected missing thickness rectangles AssertionError
+verified [25, 25, 0, 1, 17]
+rejected missing wave numbers AssertionError
+rejected unforced stationary witness AssertionError
